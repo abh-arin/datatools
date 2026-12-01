@@ -6,3 +6,9 @@ def show(n):
         print(file.read_text())
     else:
         print('Experiment not found')
+
+
+from .algorithms import ALGORITHMS
+
+def algorithm(n):
+    print(ALGORITHMS.get(n, "Experiment not found"))
